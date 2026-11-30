@@ -1,0 +1,41 @@
+dataset	algorithm	expected	actual
+dense_network	participant_1	491	491
+dense_network	participant_2	491	491
+dense_network	participant_3	491	491
+dense_network	participant_4	491	491
+dense_network	participant_5	491	491
+layered_network	participant_1	2891	2891
+layered_network	participant_2	2891	2891
+layered_network	participant_3	2891	2891
+layered_network	participant_4	2891	2891
+layered_network	participant_5	2891	2891
+sparse_network	participant_1	14	14
+sparse_network	participant_2	14	14
+sparse_network	participant_3	14	14
+sparse_network	participant_4	14	14
+sparse_network	participant_5	14	14
+parallel_paths	participant_1	106	106
+parallel_paths	participant_2	106	106
+parallel_paths	participant_3	106	106
+parallel_paths	participant_4	106	106
+parallel_paths	participant_5	106	106
+long_chain	participant_1	100	100
+long_chain	participant_2	100	100
+long_chain	participant_3	100	100
+long_chain	participant_4	100	100
+long_chain	participant_5	100	100
+classic six vertices	participant_1	23	23
+classic six vertices	participant_2	23	23
+classic six vertices	participant_3	23	23
+classic six vertices	participant_4	23	23
+classic six vertices	participant_5	23	23
+no path	participant_1	0	0
+no path	participant_2	0	0
+no path	participant_3	0	0
+no path	participant_4	0	0
+no path	participant_5	0	0
+two paths	participant_1	7	7
+two paths	participant_2	7	7
+two paths	participant_3	7	7
+two paths	participant_4	7	7
+two paths	participant_5	7	7

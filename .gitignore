@@ -2,5 +2,7 @@ build/
 .vs/
 .vscode/
 *.exe
-release.csv
-release.txt
+/release.csv
+/release.txt
+/correctness.tsv
+/timing_samples.tsv
