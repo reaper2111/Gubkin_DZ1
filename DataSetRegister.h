@@ -66,5 +66,17 @@ inline std::stack<DataSet> GenerateDataSets() {
             dense.edges.push_back({v, u, 1 + (v * 17 + u * 13) % 100});
         }
     tests.push({"dense_network", dense, 0, 159, 491});
+
+    // Кольцо
+    tests.push({"ring", {4, {
+        {0, 1, 7}, {1, 2, 5},
+        {2, 3, 6}, {3, 0, 9}
+    }}, 0, 3, 5});
+
+    // Путь с петлями
+    tests.push({"self_loops", {3, {
+        {0, 1, 7}, {1, 2, 5},
+        {0, 0, 100}, {1, 1, 100}, {2, 2, 100}
+    }}, 0, 2, 5});
     return tests;
 }
