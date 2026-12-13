@@ -1,11 +1,10 @@
-#pragma once
-#include "../Graph.h"
+#include "../Participants.h"
 #include <vector>
 #include <queue>
 #include <algorithm>
 #include <climits>
 
-inline long long participant_2(const Graph& graph, int source, int sink) {
+long long participant_2(const Graph& graph, int source, int sink) {
     int n = graph.n;
     if (source == sink) return 0;
 

@@ -1,6 +1,4 @@
-#pragma once
-
-#include "../Graph.h"
+#include "../Participants.h"
 
 #include <algorithm>
 #include <climits>
@@ -8,7 +6,7 @@
 
 namespace participant_3_detail {
 
-inline long long DijkstraWidest(
+long long DijkstraWidest(
     int n,
     int source,
     int sink,
@@ -62,7 +60,7 @@ inline long long DijkstraWidest(
 
 } // namespace participant_3_detail
 
-inline long long participant_3(const Graph& graph, int source, int sink)
+long long participant_3(const Graph& graph, int source, int sink)
 {
     if (source == sink || graph.n <= 0) {
         return 0;

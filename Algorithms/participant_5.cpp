@@ -1,5 +1,4 @@
-#pragma once
-#include "../Graph.h"
+#include "../Participants.h"
 #include <vector>
 #include <queue>
 #include <limits>
@@ -106,7 +105,7 @@ private:
 
 }  // namespace participant_5_detail
 
-inline long long participant_5(const Graph& graph, int source, int sink) {
+long long participant_5(const Graph& graph, int source, int sink) {
     participant_5_detail::Dinic d(graph.n);
     for (const Edge& e : graph.edges)
         d.AddEdge(e.from, e.to, e.capacity);

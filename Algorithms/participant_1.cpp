@@ -1,5 +1,4 @@
-#pragma once
-#include "../Graph.h"
+#include "../Participants.h"
 #include <algorithm>
 #include <limits>
 #include <vector>
@@ -26,7 +25,7 @@ struct Network {
     }
 };
 
-inline long long dfs(Network& net, int vertex, int sink, long long limit,
+long long dfs(Network& net, int vertex, int sink, long long limit,
                      std::vector<bool>& visited) {
     if (vertex == sink) return limit;
     visited[vertex] = true;
@@ -47,7 +46,7 @@ inline long long dfs(Network& net, int vertex, int sink, long long limit,
 }
 } // namespace participant_1_detail
 
-inline long long participant_1(const Graph& graph, int source, int sink) {
+long long participant_1(const Graph& graph, int source, int sink) {
     if (source == sink) return 0;
     participant_1_detail::Network net(graph);
     long long flow = 0;

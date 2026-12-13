@@ -1,5 +1,4 @@
-#pragma once
-#include "../Graph.h"
+#include "../Participants.h"
 #include <algorithm>
 #include <cstddef>
 #include <vector>
@@ -96,7 +95,7 @@ private:
 
 }
 
-inline long long participant_4(const Graph& graph, int source, int sink) {
+long long participant_4(const Graph& graph, int source, int sink) {
     if (graph.n <= 0 || source == sink) return 0;
     if (source < 0 || source >= graph.n || sink < 0 || sink >= graph.n) return 0;
     participant_4_detail::ScalingNetwork network(graph);
