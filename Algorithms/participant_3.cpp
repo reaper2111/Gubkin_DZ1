@@ -1,3 +1,6 @@
+///https://ru.wikibooks.org/wiki/Реализации_алгоритмов/Алгоритм_Дейкстры
+///https://www.geeksforgeeks.org/dsa/dijkstras-shortest-path-algorithm-using-set-in-stl/
+
 #include "../Participants.h"
 
 #include <algorithm>
